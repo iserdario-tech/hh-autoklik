@@ -12,8 +12,8 @@
 
 **→ [Последняя версия (Releases)](https://github.com/iserdario-tech/hh-autoklik/releases/latest)**
 
-- **macOS** — файл `hh autoklik.dmg`
-- **Windows** — файл `.exe` (добавляется отдельно)
+- **macOS** — файл `hh-autoklik-macOS-1.0.3.dmg`
+- **Windows** — файл `hh-autoklik-windows-1.0.3.zip` (распаковать → запустить `hh autoklik.exe`)
 
 ### Установка на macOS
 1. Открой скачанный `hh autoklik.dmg`.
